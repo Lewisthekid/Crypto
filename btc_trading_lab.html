@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="A beginner-friendly Bitcoin spot trading learning plan, built around risk management, chart reading and demo practice.">
+<title>BTC Trading Lab | Beginner's Field Guide</title>
+<style>
+:root{--bg:#0b1020;--panel:#131b2e;--panel2:#19243a;--text:#eef3ff;--muted:#a8b5ce;--line:#2b3852;--accent:#f4b942;--green:#45d6a0;--red:#ff7584;--blue:#8bb7ff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#1a2b49 0,transparent 36%),var(--bg);color:var(--text);font:16px/1.65 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+a{color:var(--blue)}.wrap{width:min(1100px,92%);margin:auto}.top{padding:22px 0;border-bottom:1px solid var(--line)}.brand{font-weight:800;letter-spacing:.12em;color:var(--accent);font-size:.85rem}.hero{padding:66px 0 42px}.eyebrow{color:var(--accent);font-weight:700;text-transform:uppercase;letter-spacing:.14em;font-size:.75rem}.hero h1{font-size:clamp(2.5rem,7vw,5rem);line-height:1.02;letter-spacing:-.055em;margin:14px 0}.hero p{color:var(--muted);max-width:680px;font-size:1.1rem}.tag{display:inline-block;border:1px solid #66532c;color:#ffd477;border-radius:999px;padding:5px 11px;font-size:.78rem;margin:7px 6px 0 0}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:28px 0 46px}.stat,.card{background:linear-gradient(145deg,var(--panel),#11192a);border:1px solid var(--line);border-radius:17px;padding:20px}.stat small{display:block;color:var(--muted);font-size:.78rem}.stat strong{font-size:1.35rem}.section{padding:26px 0 38px}.section h2{font-size:1.8rem;letter-spacing:-.03em;margin:0 0 8px}.lead{color:var(--muted);margin-top:0}.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.card h3{margin:0 0 8px}.card p,.card li{color:var(--muted)}.card ul{padding-left:20px;margin-bottom:0}.number{color:var(--accent);font-weight:800;font-size:.8rem;letter-spacing:.12em}.callout{border-left:3px solid var(--accent);background:#201d17;padding:15px 18px;border-radius:0 12px 12px 0;color:#f6e7c4;margin:18px 0}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}th,td{text-align:left;padding:12px;border-bottom:1px solid var(--line)}th{color:var(--muted);font-size:.82rem}td:last-child,th:last-child{text-align:right}.pill{display:inline-block;border-radius:8px;background:#25334d;padding:3px 8px;color:var(--blue);font-size:.8rem}
+.formula{background:#0c1424;border:1px solid var(--line);border-radius:14px;padding:18px;text-align:center;font-size:1.15rem;font-weight:700;color:var(--accent);margin:15px 0}
+.chartbox{background:var(--panel);border:1px solid var(--line);border-radius:17px;padding:18px;overflow:hidden}.bars{height:220px;display:flex;align-items:end;gap:9px;padding:18px 5px 0;border-bottom:1px solid var(--line)}.barwrap{height:100%;flex:1;display:flex;align-items:end;justify-content:center;position:relative}.bar{width:72%;max-width:46px;background:linear-gradient(180deg,#f6c65e,#d18b23);border-radius:7px 7px 0 0;min-height:3px}.barlabel{position:absolute;bottom:-28px;font-size:.7rem;color:var(--muted)}.chartnote{color:var(--muted);font-size:.82rem;margin:38px 0 0}
+.weeks{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.week{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px}.week h3{margin:0 0 12px}.task{display:flex;gap:10px;align-items:flex-start;margin:10px 0;color:var(--muted)}.task input{accent-color:var(--green);margin-top:6px;width:17px;height:17px}.progress{height:9px;background:#26334a;border-radius:99px;overflow:hidden;margin:12px 0 20px}.progress span{display:block;height:100%;width:0;background:var(--green);transition:width .2s}
+details{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 17px;margin:10px 0}summary{font-weight:700;cursor:pointer}details p{color:var(--muted);margin-bottom:0}
+footer{border-top:1px solid var(--line);padding:30px 0 45px;color:var(--muted);font-size:.88rem}.warning{color:#ffd477;font-weight:700}.small{font-size:.85rem;color:var(--muted)}
+@media(max-width:720px){.stats{grid-template-columns:repeat(2,1fr)}.grid,.weeks{grid-template-columns:1fr}.hero{padding-top:44px}.stat{padding:15px}th,td{padding:10px 7px;font-size:.9rem}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap"><div class="brand">BTC TRADING LAB</div></div></header>
+<main class="wrap">
+<section class="hero">
+<div class="eyebrow">Beginner field guide · Spot trading · No leverage</div>
+<h1>Learn the market.<br><span style="color:var(--accent)">Protect your capital.</span></h1>
+<p>A practical starter plan for learning Bitcoin day trading. The focus is on reading charts, planning trades, controlling risk and practising before putting real money at stake.</p>
+<span class="tag">BTC / ZAR</span><span class="tag">Daily trading style</span><span class="tag">Demo-first approach</span>
+<div class="stats">
+<div class="stat"><small>Illustrative starting balance</small><strong>R1,000</strong></div>
+<div class="stat"><small>Method</small><strong>Spot only</strong></div>
+<div class="stat"><small>Leverage</small><strong>0×</strong></div>
+<div class="stat"><small>Practice phase</small><strong>30 days</strong></div>
+</div>
+</section>
+
+<section class="section">
+<h2>01 / Your trading rules</h2><p class="lead">Rules are there to stop one emotional decision from wrecking the account.</p>
+<div class="grid">
+<div class="card"><h3>Risk limits for practice</h3><ul><li>Illustrative maximum loss per trade: R10–R20.</li><li>Maximum two planned trades per day.</li><li>Stop for the day after a R20 loss.</li><li>Never increase risk to recover a loss.</li></ul></div>
+<div class="card"><h3>Non-negotiables</h3><ul><li>No leverage or futures.</li><li>No borrowing money to trade.</li><li>No signal groups or guaranteed-return promises.</li><li>No trade is compulsory; sitting out is a valid decision.</li></ul></div>
+</div>
+<div class="callout"><strong>Important:</strong> These are conservative learning limits, not a recommendation to trade live. With a R1,000 account, fees and spread can take a meaningful bite out of small trades. Practise on a simulator first.</div>
+</section>
+
+<section class="section">
+<h2>02 / Four chart concepts to learn</h2><p class="lead">Don't try to learn every indicator at once. Start with price itself.</p>
+<div class="grid">
+<div class="card"><div class="number">CONCEPT 01</div><h3>Trends</h3><p>An uptrend often forms higher highs and higher lows. A downtrend often forms lower highs and lower lows. Sideways markets lack a clear direction.</p></div>
+<div class="card"><div class="number">CONCEPT 02</div><h3>Support & resistance</h3><p>Price areas where buyers or sellers have repeatedly appeared. Treat them as zones, not perfectly precise lines.</p></div>
+<div class="card"><div class="number">CONCEPT 03</div><h3>Volume</h3><p>Volume shows how much is being traded. It can help you judge whether a price move has meaningful participation behind it.</p></div>
+<div class="card"><div class="number">CONCEPT 04</div><h3>Stops & targets</h3><p>Plan where you would exit if the idea is wrong and where you might take profit. A stop order cannot guarantee the exact exit price during fast markets.</p></div>
+</div>
+</section>
+
+<section class="section">
+<h2>03 / A simple setup to practise</h2><p class="lead">Trend-pullback practice exercise — a framework to test, not a proven profitable strategy.</p>
+<div class="card">
+<ol style="padding-left:22px;color:var(--muted)">
+<li>Open the BTC/ZAR chart.</li><li>Use the 4-hour chart to assess the broader trend.</li><li>Use the 1-hour chart to look for a possible setup.</li><li>Wait for price to pull back towards a previously observed support zone.</li><li>Look for evidence buyers are returning; don't assume a bounce is guaranteed.</li><li>Calculate the position size and possible loss before entering.</li><li>Skip the trade if the potential reward does not justify the risk.</li>
+</ol>
+<div class="pill">Practice target: 1:2 risk-to-reward</div>
+<p class="small">A 1:2 ratio means a planned R10 risk for a possible R20 reward. It does not mean the trade has a 50% or better chance of winning.</p>
+</div>
+</section>
+
+<section class="section">
+<h2>04 / Position sizing example</h2><p class="lead">Choose the amount you can afford to lose first, then calculate the position size.</p>
+<div class="formula">Position size = Maximum acceptable loss ÷ Stop distance</div>
+<div class="grid">
+<div class="card"><h3>Example assumptions</h3><table><tr><td>Account balance</td><td>R1,000</td></tr><tr><td>Maximum planned loss</td><td>R10</td></tr><tr><td>Stop distance</td><td>2%</td></tr><tr><td>Illustrative position size</td><td><strong>R500</strong></td></tr></table></div>
+<div class="card"><h3>What that means</h3><p>If a R500 position falls by 2%, the loss is about R10 before fees, spread and slippage.</p><p class="warning">Actual losses can be larger if the market moves quickly or the stop executes at a worse price.</p></div>
+</div>
+</section>
+
+<section class="section">
+<h2>05 / Your 30-day learning programme</h2><p class="lead">Tick off each task as you complete it. Your progress stays in this browser on this device.</p>
+<div id="progressText" class="small">0 of 16 tasks completed</div><div class="progress"><span id="progressBar"></span></div>
+<div class="weeks" id="weeks"></div>
+</section>
+
+<section class="section">
+<h2>06 / Useful learning tools</h2>
+<div class="grid">
+<div class="card"><h3>TradingView</h3><p>Chart BTC/ZAR, switch between 1-hour and 4-hour timeframes, and explore paper trading.</p><a href="https://www.tradingview.com/" target="_blank" rel="noopener">Open TradingView ↗</a></div>
+<div class="card"><h3>CoinMarketCap</h3><p>Check cryptocurrency market data and historical price information.</p><a href="https://coinmarketcap.com/" target="_blank" rel="noopener">Open CoinMarketCap ↗</a></div>
+</div>
+</section>
+
+<section class="section">
+<h2>07 / Keep a trade journal</h2><p class="lead">Record every simulated trade — including the ones you skip or get wrong.</p>
+<div class="card">
+<table><thead><tr><th>What to record</th><th>Example / note</th></tr></thead><tbody>
+<tr><td>Date & time</td><td>When was the setup observed?</td></tr>
+<tr><td>Market condition</td><td>Uptrend, downtrend or sideways?</td></tr>
+<tr><td>Entry & exit</td><td>Planned and actual prices</td></tr>
+<tr><td>Stop & target</td><td>Where would the idea be invalidated?</td></tr>
+<tr><td>Reason for trade</td><td>Which rules did the setup meet?</td></tr>
+<tr><td>Result after costs</td><td>Profit or loss including estimated fees</td></tr>
+<tr><td>Lesson</td><td>What would you repeat or change?</td></tr>
+</tbody></table>
+</div>
+</section>
+
+<section class="section">
+<h2>08 / Important questions</h2>
+<details><summary>Should I trade every day?</summary><p>No. Only trade when your planned setup appears. Forcing trades creates unnecessary risk.</p></details>
+<details><summary>Does a demo win streak prove I'm ready?</summary><p>No. A winning streak can happen by chance. Review a meaningful sample of trades, include fees and slippage, and check whether you followed consistent rules through losing periods. Even good demo results do not guarantee live success.</p></details>
+<details><summary>Can I use futures or leverage later?</summary><p>This learning plan deliberately excludes them. Leverage magnifies losses and can liquidate a position. Focus on understanding unleveraged spot markets first.</p></details>
+<details><summary>Can I open an exchange account at 17?</summary><p>Many platforms require users to be 18 or older. Check the platform's current terms and local requirements. Do not bypass age checks or use another person's identity. You can learn charting and use a simulator without a live account.</p></details>
+<details><summary>What about tax in South Africa?</summary><p>Crypto disposals may have income-tax or capital-gains-tax consequences depending on the facts. Keep records and consult SARS guidance or a qualified tax practitioner if you begin transacting.</p></details>
+</section>
+<div class="callout"><strong>The goal:</strong> become consistent at following a process before risking money. Your first job is not to make R100 a day. It is to learn how not to lose money carelessly.</div>
+</main>
+<footer><div class="wrap"><p><strong>BTC TRADING LAB</strong> · Educational material only, not financial advice or a signal service.</p><p>Bitcoin is volatile. You can lose some or all of the money you put at risk. Past market performance does not predict future results. Check current exchange fees, eligibility rules and South African regulatory/tax requirements before taking action.</p><p>Learning links: <a href="https://www.fsca.co.za/" target="_blank" rel="noopener">FSCA</a> · <a href="https://www.sars.gov.za/" target="_blank" rel="noopener">SARS</a></p></div></footer>
+<script>
+const weeks=[
+["Week 1 — Understand the market",["Learn candlesticks and chart timeframes","Identify trends and market structure","Mark support and resistance zones","Observe BTC daily without trading"]],
+["Week 2 — Learn your setup",["Study trend pullbacks","Practise identifying possible entries","Learn stop-loss placement","Write down 10 hypothetical trades"]],
+["Week 3 — Demo trading",["Take only trades matching your setup","Record entry, exit and reason","Calculate fees and risk-to-reward","Review every losing trade"]],
+["Week 4 — Review performance",["Complete your trade journal","Calculate win rate and average profit/loss","Identify repeated mistakes","Decide whether more demo practice is needed"]]
+];
+const host=document.getElementById('weeks');
+weeks.forEach((w,i)=>{const section=document.createElement('section');section.className='week';const h=document.createElement('h3');h.textContent=w[0];section.appendChild(h);w[1].forEach((t,j)=>{const label=document.createElement('label');label.className='task';const input=document.createElement('input');input.type='checkbox';input.dataset.id=`${i}-${j}`;const span=document.createElement('span');span.textContent=t;label.append(input,span);section.appendChild(label)});host.appendChild(section)});
+const checks=[...document.querySelectorAll('input[type=checkbox]')];
+checks.forEach(c=>{c.checked=localStorage.getItem('btclab-'+c.dataset.id)==='1';c.addEventListener('change',()=>{localStorage.setItem('btclab-'+c.dataset.id,c.checked?'1':'0');update()})});
+function update(){const n=checks.filter(c=>c.checked).length;document.getElementById('progressText').textContent=`${n} of 16 tasks completed`;document.getElementById('progressBar').style.width=(n/16*100)+'%'}update();
+</script>
+</body>
+</html>
